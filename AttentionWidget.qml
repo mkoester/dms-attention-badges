@@ -4,6 +4,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "Rules.js" as Rules
 
 // Renders what the daemon counted. Deliberately has no logic of its own: the
@@ -64,7 +65,7 @@ PluginComponent {
                     spacing: Theme.spacingXS
                     opacity: modelData ? 1 : 0.4
 
-                    DankIcon {
+                    DIcon {
                         anchors.verticalCenter: parent.verticalCenter
                         name: modelData ? modelData.icon : "notifications_paused"
                         size: root.iconSize
@@ -94,7 +95,7 @@ PluginComponent {
                 Column {
                     spacing: 0
 
-                    DankIcon {
+                    DIcon {
                         anchors.horizontalCenter: parent.horizontalCenter
                         name: modelData ? modelData.icon : "notifications_paused"
                         size: root.iconSize
@@ -139,7 +140,7 @@ PluginComponent {
                         Row {
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 anchors.verticalCenter: parent.verticalCenter
                                 name: targetSection.target.icon
                                 size: Theme.fontSizeLarge
